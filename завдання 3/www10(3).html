@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація</title>
+    <link rel="stylesheet" href="style(3).css">
+</head>
+<body>
+    <div class="container">
+        <form class="registration-form">
+            <div class="form-section">
+                <h2 class="section-title">Registration form</h2>
+                
+                <div class="form-row">
+                    <div class="input-group full-width">
+                        <span class="input-icon">
+                            <img src="images/username.png" alt="User icon" class="icon-image">
+                        </span>
+                        <input type="text" class="form-input" placeholder="Username">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group full-width">
+                        <span class="input-icon">
+                            <img src="images/email.png" alt="Email icon" class="icon-image">
+                        </span>
+                        <input type="email" class="form-input" placeholder="Email address">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <span class="input-icon">
+                            <img src="images/pswd.png" alt="Password icon" class="icon-image">
+                        </span>
+                        <input type="password" class="form-input" placeholder="Password">
+                    </div>
+                    <div class="input-group">
+                        <input type="password" class="form-input no-icon" placeholder="Confirm password">
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" class="checkbox-input">
+                        <span class="checkbox-text">I want to receive news and special offers</span>
+                    </label>
+                </div>
+
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" class="checkbox-input">
+                        <span class="checkbox-text">I agree with the Terms and Conditions</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2 class="section-title">Personal details</h2>
+                
+                <div class="form-row">
+                    <div class="input-group">
+                        <input type="text" class="form-input no-icon" placeholder="First name">
+                    </div>
+                    <div class="input-group">
+                        <input type="text" class="form-input no-icon" placeholder="Last name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <select class="form-select">
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" class="form-input no-icon" placeholder="mm/dd/yyyy">
+                    </div>
+                </div>
+            </div>
+            <div class="form-footer">
+                <button type="submit" class="submit-button">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

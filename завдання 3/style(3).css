@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8e8e8;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.registration-form {
+    background-color: #f9f9f9;
+    border-radius: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 50px 60px;
+}
+
+.form-section {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+    padding: 0 20px;
+}
+
+.form-section:first-child {
+    border-right: 1px solid #e0e0e0;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 35px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    flex: 1;
+    position: relative;
+}
+
+.input-group.full-width {
+    width: 100%;
+}
+
+.input-icon {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #333;
+    display: flex;
+    align-items: center;
+    pointer-events: none;
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    border: 2px solid #333;
+    border-radius: 50%;
+    justify-content: center;
+}
+
+.icon-image {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-bottom: 1px solid #999;
+    background-color: transparent;
+    font-size: 14px;
+    color: #333;
+    transition: border-color 0.3s;
+}
+
+.form-input:not(.no-icon) {
+    padding-left: 45px;
+}
+
+.form-input:focus {
+    outline: none;
+    border-bottom-color: #333;
+}
+
+.form-input::placeholder {
+    color: #888;
+}
+
+.form-select {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-bottom: 1px solid #999;
+    background-color: transparent;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.form-select:focus {
+    outline: none;
+    border-bottom-color: #333;
+}
+
+.checkbox-group {
+    margin-bottom: 15px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.checkbox-input {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    cursor: pointer;
+    accent-color: #000;
+}
+
+.checkbox-text {
+    font-size: 13px;
+    color: #333;
+}
+
+.form-footer {
+    text-align: right;
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 1px solid #ccc;
+}
+
+.submit-button {
+    padding: 14px 50px;
+    background-color: #00a7b8;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #008c9e;
+}
+
+.submit-button:active {
+    transform: translateY(1px);
+}
+
+@media (max-width: 900px) {
+    .form-section {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border-right: none;
+    }
+
+    .form-section:first-child {
+        border-right: none;
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .registration-form {
+        padding: 40px 50px;
+    }
+}
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    .registration-form {
+        padding: 30px 20px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+        margin-bottom: 0;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .input-group:last-child {
+        margin-bottom: 0;
+    }
+
+    .checkbox-group {
+        margin-bottom: 12px;
+    }
+
+    .form-footer {
+        text-align: center;
+        margin-top: 30px;
+        padding-top: 30px;
+    }
+
+    .submit-button {
+        width: 100%;
+        padding: 14px 20px;
+    }
+}

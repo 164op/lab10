@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дані кредитної карти</title>
+    <link rel="stylesheet" href="style(1).css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            CREDIT CARD DETAILS
+        </div>
+        <div class="form-content">
+            <form id="cardForm">
+                <div class="form-group">
+                    <label for="cardNumber">Card Number</label>
+                    <input 
+                        type="text" 
+                        id="cardNumber" 
+                        placeholder="1234 5678 9012 3456"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="cardName">Name On Card</label>
+                    <input 
+                        type="text" 
+                        id="cardName" 
+                        placeholder="Name Surname"
+                    >
+                </div>
+
+                <div class="row">
+                    <div class="col">
+                        <div class="form-group">
+                            <label for="expiryMonth">Expiry Date</label>
+                            <input 
+                                type="text" 
+                                id="expiryMonth" 
+                                placeholder="02"
+                            >
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="form-group">
+                            <label>&nbsp;</label>
+                            <input 
+                                type="text" 
+                                id="expiryYear" 
+                                placeholder="2017"
+                            >
+                        </div>
+                    </div>
+                    <div class="col-small">
+                        <div class="form-group">
+                            <label for="cvv">CVV / CVN</label>
+                            <input 
+                                type="text" 
+                                id="cvv" 
+                                placeholder="•••"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </form>
+
+            <div class="decoration">
+                <img src="images/moon_flag.png" alt="Decoration" class="decoration-image">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
